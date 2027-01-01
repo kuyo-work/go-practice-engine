@@ -1,0 +1,8 @@
+.local/
+.build/
+.swiftpm/
+build*/
+.DS_Store
+audit/
+rc-evidence/
+dist/
