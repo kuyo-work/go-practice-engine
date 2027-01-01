@@ -156,6 +156,16 @@ cmake --build build --config Release --parallel
 ctest --test-dir build -C Release --output-on-failure
 ```
 
+## License and optional attribution
+
+Go Practice Engine is free and open-source software under the [MIT License](LICENSE). You are welcome to use, modify, redistribute, or integrate it into personal and commercial projects.
+
+If you use this engine, a credit or a link to the original project is appreciated and encouraged, but **not required** as a separate attribution in your app, website, or documentation. For example: [Powered by Go Practice Engine](https://github.com/kuyo-work/go-practice-engine).
+
+This recommendation does not add any license conditions. The copyright and license notices required by the MIT License must still be retained in copies or substantial portions of the software.
+
+**日本語:** 本エンジンはMITライセンスのもとで、個人利用・商用利用を問わず自由に利用、改変、再配布できます。利用する際は、出典の明記や本リポジトリへのリンクを推奨しますが、アプリの画面やWebサイト、ドキュメントへの追加クレジットは必須ではありません。これはMITライセンスの条件を追加するものではなく、同ライセンスに基づく著作権表示とライセンス文の保持は必要です。
+
 ## Feedback and packaging
 
 There is no telemetry. Use the host's feedback channel or this repository's [Issues page](https://github.com/kuyo-work/go-practice-engine/issues) with the [report template](.github/ISSUE_TEMPLATE/practice.md). Include the relevant board and move sequence without personal details. Human judgments of comfort, difficulty and naturalness remain unverified.
