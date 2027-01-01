@@ -1,10 +1,29 @@
-# Go Practice · 0.2.0-rc.1
+# Go Practice Engine
 
-Public source release candidate, licensed under the MIT License. See [changes and migration notes](CHANGELOG.md).
+**A lightweight, offline Go (囲碁) engine built for comfortable practice matches.**
 
-A local CPU-only practice partner for 9×9, 13×13 and experimental 19×19 Go. Start with 9×9 at level 1 or 2 for short turns. The five levels are provisional and have no rank equivalents. The engine never resigns.
+Go Practice is intended for beginners and intermediate players who want a responsive training opponent, and for developers who want to add computer opponents to their own Go applications. Its goal is enjoyable, natural practice rather than maximum competitive strength.
 
-The C++17 static library and GTP v2 executable share one rules and search implementation. The runtime uses only the standard library. There is no model, training data, network access, UI or background work. See [verification and examples from actual games](VERIFICATION.md) before relying on playing quality.
+The engine uses a bounded Monte Carlo tree search with original local Go heuristics. It runs entirely on the CPU in C++17, with no neural-network weights, training data, external engine or network connection.
+
+### Features
+
+- **Practice first:** five adjustable presets, designed for different response times and levels of search. These are provisional settings, not certified ranks.
+- **Flexible board sizes:** 9×9 and 13×13, with experimental support for 19×19.
+- **Portable integration:** a C API (ABI version 1), GTP v2 command-line interface, CMake and Swift Package Manager.
+- **Local and private:** no online calls, telemetry, accounts or background computation. Your host application controls game records and final scoring.
+- **Small footprint:** standard-library-only runtime, configurable time/node limits, bounded node allocation and cancellation.
+- **Open source:** [MIT License](LICENSE).
+
+### 日本語
+
+囲碁の練習対局に特化した軽量・オフライン動作のオープンソースエンジンです。最高棋力ではなく、初心者から中級者までが気軽に対局できることを重視しています。9路・13路と実験的な19路に対応し、5段階の難易度設定を備えます。
+
+C++17で実装されており、学習済みモデルや外部サービスを必要としません。C API、GTP、CMake、Swift Package Managerを通じて、さまざまな囲碁アプリへの組み込みを想定しています。
+
+### Project status
+
+Version **0.2.0-rc.1** is a public release candidate. Start with 9×9 at level 1 or 2 for short turns. The engine does not resign. It is not a professional-strength analysis tool or a complete implementation of national scoring rules. Playing quality and perceived difficulty will be refined through real-user feedback. See [verification](VERIFICATION.md), [changes and migration notes](CHANGELOG.md), and [the feedback template](.github/ISSUE_TEMPLATE/practice.md).
 
 ## Build and play
 
@@ -139,9 +158,9 @@ ctest --test-dir build -C Release --output-on-failure
 
 ## Feedback and packaging
 
-There is no telemetry. After distribution, use the host's feedback channel or the future repository's Issues page with the [report template](.github/ISSUE_TEMPLATE/practice.md). Include the relevant board and move sequence without personal details. Human judgments of comfort, difficulty and naturalness remain unverified.
+There is no telemetry. Use the host's feedback channel or this repository's [Issues page](https://github.com/kuyo-work/go-practice-engine/issues) with the [report template](.github/ISSUE_TEMPLATE/practice.md). Include the relevant board and move sequence without personal details. Human judgments of comfort, difficulty and naturalness remain unverified.
 
-Run `python3 tools/package.py` to create a local source ZIP and SHA-256 digest under `dist/`. The allowlist excludes builds, internal notes, review material and logs. The archive is for local testing pending release approval.
+Run `python3 tools/package.py` to create a local source ZIP and SHA-256 digest under `dist/`. The allowlist excludes builds, internal notes, review material and logs. The archive contains the public source and documentation only.
 
 ## Provenance
 
