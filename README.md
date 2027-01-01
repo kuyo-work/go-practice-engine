@@ -1,6 +1,6 @@
 # Go Practice · 0.2.0-rc.1
 
-Local source candidate. Public distribution and the proposed MIT holder are pending owner confirmation. See [changes and migration notes](CHANGELOG.md).
+Public source release candidate, licensed under the MIT License. See [changes and migration notes](CHANGELOG.md).
 
 A local CPU-only practice partner for 9×9, 13×13 and experimental 19×19 Go. Start with 9×9 at level 1 or 2 for short turns. The five levels are provisional and have no rank equivalents. The engine never resigns.
 
@@ -145,6 +145,6 @@ Run `python3 tools/package.py` to create a local source ZIP and SHA-256 digest u
 
 ## Provenance
 
-The rules, features, constants, search, generator, test oracle and fixtures were written for this project from its design brief. No third-party engine implementation, pattern table, weights or game collection was imported. [Proposed MIT text](LICENSE.proposed) awaits owner confirmation of the holder and release decision.
+The rules, features, constants, search, generator, test oracle and fixtures were written for this project from its design brief. No third-party engine implementation, pattern table, weights or game collection was imported. Distributed under the [MIT License](LICENSE).
 
 Conceptual and protocol references include the [GTP v2 draft](https://www.lysator.liu.se/~gunnar/gtp/gtp2-spec-draft2/gtp2-spec.html), [Gelly and Silver on UCT and RAVE](https://research.google/pubs/monte-carlo-tree-search-and-rapid-action-value-estimation-in-computer-go/), Gelly et al., *Modification of UCT with Patterns in Monte-Carlo Go* (2006, bibliographic reference only), [Wu on self-play](https://arxiv.org/abs/1902.10565) and [Tromp's concise rules](https://github.com/tromp/tromp.github.io/blob/master/go.html).

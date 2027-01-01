@@ -1,6 +1,6 @@
 # 0.2.0-rc.1 · local verification
 
-2027-01-01, macOS 27.2.1 arm64, Apple Clang 21.0.0, CMake 4.5.0, Swift 6.4.2, Python 3.15.2. The comparison version was the original 0.1.0 prototype. The local mechanical gates passed. Public release still needs owner confirmation of licensing and publication. Human feedback is planned after distribution. All five settings remain provisional, and **19×19 remains experimental**.
+2027-01-01, macOS 27.2.1 arm64, Apple Clang 21.0.0, CMake 4.5.0, Swift 6.4.2, Python 3.15.2. The comparison version was the original 0.1.0 prototype. The local mechanical gates passed. Licensing and publication were approved after the mechanical verification. Human feedback is planned after distribution. All five settings remain provisional, and **19×19 remains experimental**.
 
 ## Correctness and integration
 
@@ -110,4 +110,4 @@ The slowest normal call took 800.018 ms. In a separate comparison with **identic
 
 ## Release boundary
 
-The source archive uses an explicit file list, includes the candidate docs and tests, and excludes logs, internal design and review files, credentials and generated builds. The runtime has no third-party engine, external model or online dependency. The source inventory and dependencies were inspected locally. This does not establish legal ownership. The proposed MIT notice still requires the owner. No publication, host-app integration or device installation was performed. Use the [feedback template](.github/ISSUE_TEMPLATE/practice.md) after distribution to capture problematic move sequences, pass timing and perceived difficulty.
+The source archive uses an explicit file list, includes the candidate docs and tests, and excludes logs, internal design and review files, credentials and generated builds. The runtime has no third-party engine, external model or online dependency. The source inventory and dependencies were inspected locally. This does not establish legal ownership. The MIT notice was finalized after verification. No publication, host-app integration or device installation was performed during the mechanical verification. Use the [feedback template](.github/ISSUE_TEMPLATE/practice.md) after distribution to capture problematic move sequences, pass timing and perceived difficulty.

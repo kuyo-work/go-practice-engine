@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0-rc.1 · local candidate
+## 0.2.0-rc.1 · source release candidate
 
 - Reconsider open regions bordered by one color, vulnerable connections, supported cuts and single-stone throw-ins with a verified recapture. Check atari liberties before a zero-time fallback.
 - Include third- and fourth-line openings and account for spacing from friendly and opposing stones. Increase the first two simulation budgets and narrow variation across levels.

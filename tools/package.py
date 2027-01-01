@@ -6,7 +6,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 root = Path(__file__).resolve().parent.parent
 name = "go-practice-0.2.0-rc.1"
 files = """
-CMakeLists.txt Package.swift LICENSE.proposed README.md VERIFICATION.md CHANGELOG.md
+CMakeLists.txt Package.swift LICENSE README.md VERIFICATION.md CHANGELOG.md
 Sources/Practice/core.cpp Sources/Practice/core.hpp Sources/Practice/policy.hpp
 Sources/Practice/search.cpp Sources/Practice/include/practice.h
 Sources/Practice/include/module.modulemap Sources/gtp/main.cpp
